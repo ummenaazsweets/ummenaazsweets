@@ -10,7 +10,7 @@ build/
 !.env.example
 
 # Local enquiry data & runtime databases
-data/
+/data/
 *.local.json
 enquiries*.json
 *.sqlite

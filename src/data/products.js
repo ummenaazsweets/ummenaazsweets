@@ -1,0 +1,188 @@
+export const CATALOGUE_CATEGORIES = [
+  'All',
+  'Daily Sweets',
+  'Milk Sweets',
+  'Traditional Mithai',
+  'Function Specials',
+  'Gift Boxes',
+];
+
+export const PRODUCTS = [
+  {
+    id: 'gulab-jamun',
+    slug: 'gulab-jamun',
+    name: 'Gulab Jamun',
+    shortDescription:
+      'Soft golden khoya dumplings soaked in sweet fragrant syrup.',
+    description:
+      'Soft golden khoya dumplings soaked in sweet fragrant syrup. Available per piece or in neatly packed 15-piece boxes for everyday sharing and family gatherings.',
+    categories: ['Daily Sweets', 'Traditional Mithai'],
+    badge: 'Everyday Classic',
+    image: '/images/gulab-jamun.jpg',
+    webpImage: '/images/gulab-jamun.webp',
+    webpSmallImage: '/images/gulab-jamun-sm.webp',
+    isAvailable: true,
+    hidePrice: false,
+    pricing: { piece: 5, box: 60 },
+    boxPieces: 15,
+    supportedOptions: ['piece', 'box'],
+    defaultOption: 'box',
+    minQty: 1,
+    defaultQty: 1,
+    quickQuantities: [1, 2, 5, 10],
+    shelfNote: 'Available per piece & per 15-piece box',
+  },
+  {
+    id: 'kalakand',
+    slug: 'kalakand',
+    name: 'Kalakand',
+    shortDescription:
+      'Rich, grainy milk sweet slow-cooked to a soft golden finish.',
+    description:
+      'Rich, grainy milk sweet slow-cooked to a soft golden finish. A timeless choice for daily treats, family guests, and traditional celebrations.',
+    categories: ['Daily Sweets', 'Milk Sweets'],
+    badge: 'Rich Milk Sweet',
+    image: '/images/kalakand.jpg',
+    webpImage: '/images/kalakand.webp',
+    webpSmallImage: '/images/kalakand-sm.webp',
+    isAvailable: true,
+    hidePrice: false,
+    pricing: { piece: 5, box: 60 },
+    boxPieces: 15,
+    supportedOptions: ['piece', 'box'],
+    defaultOption: 'box',
+    minQty: 1,
+    defaultQty: 1,
+    quickQuantities: [1, 2, 5, 10],
+    shelfNote: 'Traditional milk-based mithai (15 pieces per box)',
+  },
+  {
+    id: 'balushahi',
+    slug: 'balushahi',
+    name: 'Balushahi',
+    shortDescription:
+      'Flaky golden pastry rings lightly glazed in sweet sugar syrup.',
+    description:
+      'Flaky golden pastry rings lightly glazed in sweet sugar syrup with a tender centre. Ideal per piece or in 20-piece boxes.',
+    categories: ['Daily Sweets', 'Traditional Mithai'],
+    badge: 'Traditional Flaky',
+    image: '/images/balushahi.jpg',
+    webpImage: '/images/balushahi.webp',
+    webpSmallImage: '/images/balushahi-sm.webp',
+    isAvailable: true,
+    hidePrice: false,
+    pricing: { piece: 5, box: 80 },
+    boxPieces: 20,
+    supportedOptions: ['piece', 'box'],
+    defaultOption: 'box',
+    minQty: 1,
+    defaultQty: 1,
+    quickQuantities: [1, 2, 5, 10],
+    shelfNote: 'Flaky sugar-glazed mithai (20 pieces per box)',
+  },
+  {
+    id: 'soan-papdi',
+    slug: 'soan-papdi',
+    name: 'Soan Papdi',
+    shortDescription:
+      'Crisp, flaky golden sweet layers topped with pistachio slivers.',
+    description:
+      'Crisp, flaky golden sweet layers topped with pistachio slivers. Available per piece or in neatly packed 20-piece boxes for everyday sharing and festive gifting.',
+    categories: ['Daily Sweets', 'Traditional Mithai', 'Gift Boxes'],
+    badge: 'Classic Favourite',
+    image: '/images/soan-papdi.jpg',
+    webpImage: '/images/soan-papdi.webp',
+    webpSmallImage: '/images/soan-papdi-sm.webp',
+    isAvailable: true,
+    hidePrice: false,
+    pricing: { piece: 5, box: 80 },
+    boxPieces: 20,
+    supportedOptions: ['piece', 'box'],
+    defaultOption: 'box',
+    minQty: 1,
+    defaultQty: 1,
+    quickQuantities: [1, 2, 5, 10],
+    shelfNote: 'Prepared by Naaz Confectionery (20 pieces per box)',
+  },
+  {
+    id: 'special-gulab-jamun',
+    slug: 'special-gulab-jamun',
+    name: 'Special Gulab Jamun',
+    subtitle: 'For Functions & Weddings',
+    shortDescription:
+      'Made with pure khava for weddings, celebrations, and family functions.',
+    description:
+      'Made with pure khava specifically for weddings, receptions, dawat, and family functions. Available in bulk piece counts—enquire on WhatsApp for pricing and preparation timing.',
+    categories: ['Function Specials', 'Traditional Mithai', 'Gift Boxes'],
+    badge: 'Best for Functions & Weddings',
+    image: '/images/special-gulab-jamun.jpg',
+    webpImage: '/images/special-gulab-jamun.webp',
+    webpSmallImage: '/images/special-gulab-jamun-sm.webp',
+    isAvailable: true,
+    isBulkSpecial: true,
+    hideFromMenu: false,
+    hidePrice: true,
+    pricing: { piece: null, box: null },
+    supportedOptions: ['piece'],
+    defaultOption: 'piece',
+    minQty: 50,
+    defaultQty: 50,
+    quickQuantities: [50, 100, 200, 500],
+    shelfNote: 'Bulk function & wedding enquiries — confirm pricing on WhatsApp',
+  },
+  {
+    id: 'special-balushahi',
+    slug: 'special-balushahi',
+    name: 'Special Balushahi',
+    subtitle: 'For Functions & Weddings',
+    shortDescription:
+      'Flaky golden Balushahi drenched in rich cardamom sugar syrup for weddings, dawat, and celebrations.',
+    description:
+      'Flaky golden Balushahi drenched in rich cardamom sugar syrup, prepared for weddings, dawat, and celebrations. Enquire on WhatsApp for bulk piece counts and pricing.',
+    categories: ['Function Specials', 'Traditional Mithai', 'Gift Boxes'],
+    badge: 'Best for Functions & Weddings',
+    image: '/images/special-balushahi.jpg',
+    webpImage: '/images/special-balushahi.webp',
+    webpSmallImage: '/images/special-balushahi-sm.webp',
+    isAvailable: true,
+    isBulkSpecial: true,
+    hideFromMenu: false,
+    hidePrice: true,
+    pricing: { piece: null, box: null },
+    supportedOptions: ['piece'],
+    defaultOption: 'piece',
+    minQty: 50,
+    defaultQty: 50,
+    quickQuantities: [50, 100, 200, 500],
+    shelfNote: 'Bulk function & wedding enquiries — confirm pricing on WhatsApp',
+  },
+  {
+    id: 'assorted-sweet-box',
+    slug: 'assorted-sweet-box',
+    name: 'Assorted Sweet Box',
+    shortDescription:
+      'Custom mix of Gulab Jamun, Kalakand, Balushahi & Soan Papdi—enquire for custom gift boxes.',
+    description:
+      'Custom assorted boxes can be discussed directly on WhatsApp using our currently available sweets (Gulab Jamun, Kalakand, Balushahi, and Soan Papdi).',
+    categories: ['Gift Boxes', 'Function Specials'],
+    badge: 'Enquire for Custom Box',
+    image: null,
+    webpImage: null,
+    webpSmallImage: null,
+    isAvailable: false,
+    hidePrice: true,
+    pricing: { piece: null, box: null },
+    supportedOptions: [],
+    defaultOption: 'box',
+  },
+];
+
+export function getProductBySlug(slug) {
+  return PRODUCTS.find((product) => product.slug === slug);
+}
+
+export function getRelatedProducts(currentProduct, limit = 3) {
+  return PRODUCTS.filter(
+    (item) => item.isAvailable && item.id !== currentProduct?.id
+  ).slice(0, limit);
+}
