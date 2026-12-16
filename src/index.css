@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+/*
+  ─────────────────────────────────────────────────────────────
+  UMME NAAZ SWEETS — Royal Heritage Deep Maroon & Saffron Gold Palette
+  ─────────────────────────────────────────────────────────────
+*/
+@theme {
+  /* Primary Brand (Deep Maroon) */
+  --color-brand: #6b1d1d;
+  --color-brand-dark: #4f1414;
+  --color-brand-soft: #f9ebeb;
+
+  /* Secondary Accent (Saffron Gold) */
+  --color-gold: #d97706;
+  --color-gold-dark: #b45309;
+  --color-gold-soft: #fef3c7;
+
+  /* WhatsApp Green */
+  --color-whatsapp: #1b5e3a;
+  --color-whatsapp-dark: #14482c;
+
+  /* Page & Section Surfaces */
+  --color-ivory: #fffbf2;
+  --color-surface: #f5efe6;
+  --color-line: #e7dfd3;
+
+  /* Primary & Muted Typography */
+  --color-ink: #1f2937;
+  --color-ink-soft: #6b7280;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --shadow-card: 0 2px 8px rgba(31, 41, 55, 0.05);
+  --shadow-lift: 0 8px 20px rgba(107, 29, 29, 0.12);
+  --shadow-whatsapp: 0 4px 12px rgba(27, 94, 58, 0.3);
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    scroll-padding-top: 1rem;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  @media (min-width: 640px) {
+    html {
+      font-size: 17px;
+    }
+  }
+
+  body {
+    font-size: 1rem;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    color: var(--color-ink);
+  }
+
+  a,
+  button,
+  input {
+    touch-action: manipulation;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      scroll-padding-top: 6rem;
+    }
+  }
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* Touch-friendly range slider */
+input[type='range'].sweet-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    to right,
+    var(--color-gold) 0%,
+    var(--color-gold) var(--fill, 20%),
+    rgba(217, 119, 6, 0.2) var(--fill, 20%),
+    rgba(217, 119, 6, 0.2) 100%
+  );
+}
+
+input[type='range'].sweet-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid var(--color-gold);
+  box-shadow: 0 2px 8px rgba(31, 41, 55, 0.22);
+  cursor: pointer;
+}
+
+input[type='range'].sweet-slider::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid var(--color-gold);
+  box-shadow: 0 2px 8px rgba(31, 41, 55, 0.22);
+  cursor: pointer;
+}

@@ -1,0 +1,33 @@
+{
+  "name": "umme-naaz-sweets",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node src/index.js",
+    "server:dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^8.0.0",
+    "lucide-react": "^0.511.0",
+    "mongoose": "^8.9.5",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "rollup": "npm:@rollup/wasm-node@^4.71.1",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.5"
+  }
+}
