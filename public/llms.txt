@@ -1,0 +1,37 @@
+# Umme Naaz Sweets (UMME NAAZ SWEETS)
+
+> Traditional Indian Sweets, Mithai, Festive Sweets, and Sweet Gift Boxes in Kalaburagi, Karnataka, prepared by Naaz Confectionery.
+
+- **Website:** https://ummenaazsweets.vercel.app/
+- **Manufacturer:** Naaz Confectionery (Near Ring Road, Kalaburagi, Karnataka)
+- **FSSAI Registration:** 21216203000238
+- **Store Address:** Noorani Mohalla, Near Rafeeq Doctor Clinic, Khaja Colony, Kalaburagi, Karnataka 585104, India
+- **Coordinates:** 17.347739, 76.857004
+- **Google Maps:** https://maps.app.goo.gl/55r54hdPrHawizVr6
+- **Phone / WhatsApp:** +91 7411091123 (https://wa.me/917411091123)
+- **Opening Hours:** Enquire on WhatsApp for daily store hours
+
+## Product Catalogue
+
+### Daily & Traditional Sweets
+- **Gulab Jamun** (`/product/gulab-jamun`): Soft golden khoya dumplings soaked in sweet fragrant syrup. Available per piece (₹5) or in 15-piece boxes (₹60).
+- **Kalakand** (`/product/kalakand`): Rich, grainy milk sweet slow-cooked to a soft golden finish. Available per piece (₹5) or in 15-piece boxes (₹60).
+- **Balushahi** (`/product/balushahi`): Flaky golden pastry rings lightly glazed in sweet sugar syrup with a tender centre. Available per piece (₹5) or in 20-piece boxes (₹80).
+- **Soan Papdi** (`/product/soan-papdi`): Crisp, flaky golden sweet layers topped with pistachio slivers, prepared by Naaz Confectionery. Available per piece (₹5) or in 20-piece boxes (₹80).
+
+### Function Specials & Custom Gift Boxes
+- **Special Gulab Jamun** (`/product/special-gulab-jamun`): Made with pure khava specifically for weddings, receptions, dawat, and family functions. Available in bulk piece counts (minimum 50 pieces; quick quantities: 50, 100, 200, 500). Pricing confirmed on WhatsApp.
+- **Special Balushahi** (`/product/special-balushahi`): Flaky golden Balushahi drenched in rich cardamom sugar syrup for weddings, dawat, and celebrations. Available in bulk piece counts (minimum 50 pieces; quick quantities: 50, 100, 200, 500). Pricing confirmed on WhatsApp.
+- **Assorted Sweet Box** (`/product/assorted-sweet-box`): Custom mix of Gulab Jamun, Kalakand, Balushahi, and Soan Papdi—enquire on WhatsApp for custom gift boxes.
+
+## Ordering & Enquiry Information
+- Prices shown are indicative. Final pricing, counter availability, packaging options, and pickup or delivery arrangements are confirmed directly on WhatsApp with UMME NAAZ SWEETS at https://wa.me/917411091123 or by calling +91 7411091123.
+
+## Public Pages
+- Home: https://ummenaazsweets.vercel.app/
+- Menu: https://ummenaazsweets.vercel.app/menu
+- Gift Boxes: https://ummenaazsweets.vercel.app/gift-boxes
+- Function & Wedding Orders: https://ummenaazsweets.vercel.app/functions
+- About: https://ummenaazsweets.vercel.app/about
+- Visit Store: https://ummenaazsweets.vercel.app/visit
+- Contact: https://ummenaazsweets.vercel.app/contact
