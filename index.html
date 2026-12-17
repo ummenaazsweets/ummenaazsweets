@@ -23,122 +23,157 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Store",
-        "name": "Umme Naaz Sweets",
-        "alternateName": "UMME NAAZ SWEETS",
-        "url": "https://ummenaazsweets.vercel.app/",
-        "logo": "https://ummenaazsweets.vercel.app/images/umme-naaz-logo.png",
-        "image": "https://ummenaazsweets.vercel.app/images/hero-gulab-jamun.png",
-        "description": "Traditional Indian Sweets, Mithai, Festive Sweets, and Sweet Gift Boxes in Kalaburagi, Karnataka, prepared by Naaz Confectionery.",
-        "telephone": "+917411091123",
-        "priceRange": "₹5 - ₹80+",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Noorani Mohalla, Near Rafeeq Doctor Clinic, Khaja Colony",
-          "addressLocality": "Kalaburagi",
-          "addressRegion": "Karnataka",
-          "postalCode": "585104",
-          "addressCountry": "IN"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 17.347739,
-          "longitude": 76.857004
-        },
-        "hasMap": "https://maps.app.goo.gl/55r54hdPrHawizVr6",
-        "brand": {
-          "@type": "Brand",
-          "name": "Naaz Confectionery"
-        },
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Traditional Indian Sweets Catalogue",
-          "itemListElement": [
-            {
+        "@graph": [
+          {
+            "@type": "Store",
+            "@id": "https://ummenaazsweets.vercel.app/#store",
+            "name": "Umme Naaz Sweets",
+            "alternateName": "UMME NAAZ SWEETS",
+            "url": "https://ummenaazsweets.vercel.app/",
+            "logo": "https://ummenaazsweets.vercel.app/images/umme-naaz-logo.png",
+            "image": "https://ummenaazsweets.vercel.app/images/hero-gulab-jamun.png",
+            "description": "Traditional Indian Sweets, Mithai, Festive Sweets, and Sweet Gift Boxes in Kalaburagi, Karnataka, prepared by Naaz Confectionery.",
+            "telephone": "+917411091123",
+            "priceRange": "₹5 - ₹80+",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Noorani Mohalla, Near Rafeeq Doctor Clinic, Khaja Colony",
+              "addressLocality": "Kalaburagi",
+              "addressRegion": "Karnataka",
+              "postalCode": "585104",
+              "addressCountry": "IN"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 17.347739,
+              "longitude": 76.857004
+            },
+            "hasMap": "https://maps.app.goo.gl/55r54hdPrHawizVr6",
+            "brand": {
+              "@type": "Brand",
+              "name": "Naaz Confectionery"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Function & Custom Sweet Enquiries",
+              "itemListElement": [
+                {
+                  "@type": "Service",
+                  "name": "Special Gulab Jamun",
+                  "description": "Made with pure khava specifically for weddings, receptions, dawat, and family functions. Available in bulk piece counts (min 50) — enquire on WhatsApp for pricing.",
+                  "image": "https://ummenaazsweets.vercel.app/images/special-gulab-jamun.jpg",
+                  "url": "https://ummenaazsweets.vercel.app/product/special-gulab-jamun",
+                  "provider": {
+                    "@id": "https://ummenaazsweets.vercel.app/#store"
+                  }
+                },
+                {
+                  "@type": "Service",
+                  "name": "Special Balushahi",
+                  "description": "Flaky golden Balushahi drenched in rich cardamom sugar syrup for weddings, dawat, and celebrations. Available in bulk piece counts (min 50) — enquire on WhatsApp for pricing.",
+                  "image": "https://ummenaazsweets.vercel.app/images/special-balushahi.jpg",
+                  "url": "https://ummenaazsweets.vercel.app/product/special-balushahi",
+                  "provider": {
+                    "@id": "https://ummenaazsweets.vercel.app/#store"
+                  }
+                },
+                {
+                  "@type": "Service",
+                  "name": "Assorted Sweet Box",
+                  "description": "Custom mix of Gulab Jamun, Kalakand, Balushahi & Soan Papdi—enquire on WhatsApp for custom gift boxes.",
+                  "url": "https://ummenaazsweets.vercel.app/product/assorted-sweet-box",
+                  "provider": {
+                    "@id": "https://ummenaazsweets.vercel.app/#store"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Gulab Jamun",
+            "description": "Soft golden khoya dumplings soaked in sweet fragrant syrup. Available per piece or in neatly packed 15-piece boxes for everyday sharing and family gatherings.",
+            "image": "https://ummenaazsweets.vercel.app/images/gulab-jamun.jpg",
+            "url": "https://ummenaazsweets.vercel.app/product/gulab-jamun",
+            "brand": {
+              "@type": "Brand",
+              "name": "Umme Naaz Sweets"
+            },
+            "offers": {
               "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "Gulab Jamun",
-                "description": "Soft golden khoya dumplings soaked in sweet fragrant syrup. Available per piece or in 15-piece boxes.",
-                "image": "https://ummenaazsweets.vercel.app/images/gulab-jamun.jpg",
-                "url": "https://ummenaazsweets.vercel.app/product/gulab-jamun"
-              },
+              "url": "https://ummenaazsweets.vercel.app/product/gulab-jamun",
               "priceCurrency": "INR",
               "price": "60",
-              "availability": "https://schema.org/InStock"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "Kalakand",
-                "description": "Rich, grainy milk sweet slow-cooked to a soft golden finish. Available per piece or in 15-piece boxes.",
-                "image": "https://ummenaazsweets.vercel.app/images/kalakand.jpg",
-                "url": "https://ummenaazsweets.vercel.app/product/kalakand"
-              },
-              "priceCurrency": "INR",
-              "price": "60",
-              "availability": "https://schema.org/InStock"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "Balushahi",
-                "description": "Flaky golden pastry rings lightly glazed in sweet sugar syrup with a tender centre. Available per piece or in 20-piece boxes.",
-                "image": "https://ummenaazsweets.vercel.app/images/balushahi.jpg",
-                "url": "https://ummenaazsweets.vercel.app/product/balushahi"
-              },
-              "priceCurrency": "INR",
-              "price": "80",
-              "availability": "https://schema.org/InStock"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "Soan Papdi",
-                "description": "Crisp, flaky golden sweet layers topped with pistachio slivers. Available per piece or in 20-piece boxes.",
-                "image": "https://ummenaazsweets.vercel.app/images/soan-papdi.jpg",
-                "url": "https://ummenaazsweets.vercel.app/product/soan-papdi"
-              },
-              "priceCurrency": "INR",
-              "price": "80",
-              "availability": "https://schema.org/InStock"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "Special Gulab Jamun",
-                "description": "Made with pure khava specifically for weddings, receptions, dawat, and family functions. Available in bulk piece counts (min 50).",
-                "image": "https://ummenaazsweets.vercel.app/images/special-gulab-jamun.jpg",
-                "url": "https://ummenaazsweets.vercel.app/product/special-gulab-jamun"
-              },
-              "availability": "https://schema.org/InStock"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "Special Balushahi",
-                "description": "Flaky golden Balushahi drenched in rich cardamom sugar syrup for weddings, dawat, and celebrations. Available in bulk piece counts (min 50).",
-                "image": "https://ummenaazsweets.vercel.app/images/special-balushahi.jpg",
-                "url": "https://ummenaazsweets.vercel.app/product/special-balushahi"
-              },
-              "availability": "https://schema.org/InStock"
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Product",
-                "name": "Assorted Sweet Box",
-                "description": "Custom mix of Gulab Jamun, Kalakand, Balushahi & Soan Papdi—enquire on WhatsApp for custom gift boxes.",
-                "url": "https://ummenaazsweets.vercel.app/product/assorted-sweet-box"
+              "availability": "https://schema.org/InStock",
+              "seller": {
+                "@id": "https://ummenaazsweets.vercel.app/#store"
               }
             }
-          ]
-        }
+          },
+          {
+            "@type": "Product",
+            "name": "Kalakand",
+            "description": "Rich, grainy milk sweet slow-cooked to a soft golden finish. A timeless choice for daily treats, family guests, and traditional celebrations.",
+            "image": "https://ummenaazsweets.vercel.app/images/kalakand.jpg",
+            "url": "https://ummenaazsweets.vercel.app/product/kalakand",
+            "brand": {
+              "@type": "Brand",
+              "name": "Umme Naaz Sweets"
+            },
+            "offers": {
+              "@type": "Offer",
+              "url": "https://ummenaazsweets.vercel.app/product/kalakand",
+              "priceCurrency": "INR",
+              "price": "60",
+              "availability": "https://schema.org/InStock",
+              "seller": {
+                "@id": "https://ummenaazsweets.vercel.app/#store"
+              }
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Balushahi",
+            "description": "Flaky golden pastry rings lightly glazed in sweet sugar syrup with a tender centre. Ideal per piece or in 20-piece boxes.",
+            "image": "https://ummenaazsweets.vercel.app/images/balushahi.jpg",
+            "url": "https://ummenaazsweets.vercel.app/product/balushahi",
+            "brand": {
+              "@type": "Brand",
+              "name": "Umme Naaz Sweets"
+            },
+            "offers": {
+              "@type": "Offer",
+              "url": "https://ummenaazsweets.vercel.app/product/balushahi",
+              "priceCurrency": "INR",
+              "price": "80",
+              "availability": "https://schema.org/InStock",
+              "seller": {
+                "@id": "https://ummenaazsweets.vercel.app/#store"
+              }
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Soan Papdi",
+            "description": "Crisp, flaky golden sweet layers topped with pistachio slivers. Available per piece or in neatly packed 20-piece boxes for everyday sharing and festive gifting.",
+            "image": "https://ummenaazsweets.vercel.app/images/soan-papdi.jpg",
+            "url": "https://ummenaazsweets.vercel.app/product/soan-papdi",
+            "brand": {
+              "@type": "Brand",
+              "name": "Umme Naaz Sweets"
+            },
+            "offers": {
+              "@type": "Offer",
+              "url": "https://ummenaazsweets.vercel.app/product/soan-papdi",
+              "priceCurrency": "INR",
+              "price": "80",
+              "availability": "https://schema.org/InStock",
+              "seller": {
+                "@id": "https://ummenaazsweets.vercel.app/#store"
+              }
+            }
+          }
+        ]
       }
     </script>
     <link
