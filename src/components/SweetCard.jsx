@@ -144,14 +144,6 @@ export default function SweetCard({ product, horizontal = false }) {
               </div>
             )}
           </div>
-          {!product.hidePrice &&
-            typeof product.pricing?.box === 'number' &&
-            typeof product.pricing?.piece === 'number' && (
-              <p className="mt-1.5 text-sm sm:text-base font-semibold text-[#fbbf24]">
-                {product.name} - {formatRupees(product.pricing.box)} / box ({product.boxPieces} pcs) OR{' '}
-                {formatRupees(product.pricing.piece)} / piece
-              </p>
-            )}
           <p className="text-sm sm:text-base text-ivory/90 mt-1.5 leading-relaxed">
             {product.description}
           </p>

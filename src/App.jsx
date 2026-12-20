@@ -1,18 +1,17 @@
-import { Suspense, lazy, useEffect } from 'react';
+import { useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import Header from './components/Header';
 import SiteFooter from './components/SiteFooter';
 import FloatingWhatsAppButton from './components/FloatingWhatsAppButton';
 import HomePage from './pages/HomePage';
-
-const MenuPage = lazy(() => import('./pages/MenuPage'));
-const GiftBoxesPage = lazy(() => import('./pages/GiftBoxesPage'));
-const FunctionsPage = lazy(() => import('./pages/FunctionsPage'));
-const AboutPage = lazy(() => import('./pages/AboutPage'));
-const ContactPage = lazy(() => import('./pages/ContactPage'));
-const VisitPage = lazy(() => import('./pages/VisitPage'));
-const ProductDetailsPage = lazy(() => import('./pages/ProductDetailsPage'));
-const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
+import MenuPage from './pages/MenuPage';
+import GiftBoxesPage from './pages/GiftBoxesPage';
+import FunctionsPage from './pages/FunctionsPage';
+import AboutPage from './pages/AboutPage';
+import ContactPage from './pages/ContactPage';
+import VisitPage from './pages/VisitPage';
+import ProductDetailsPage from './pages/ProductDetailsPage';
+import NotFoundPage from './pages/NotFoundPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -28,25 +27,17 @@ export default function App() {
       <ScrollToTop />
       <Header />
       <main className="flex-1">
-        <Suspense
-          fallback={
-            <div className="py-16 text-center text-sm text-ink-soft">
-              Loading page...
-            </div>
-          }
-        >
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/menu" element={<MenuPage />} />
-            <Route path="/gift-boxes" element={<GiftBoxesPage />} />
-            <Route path="/functions" element={<FunctionsPage />} />
-            <Route path="/about" element={<AboutPage />} />
-            <Route path="/contact" element={<ContactPage />} />
-            <Route path="/visit" element={<VisitPage />} />
-            <Route path="/product/:slug" element={<ProductDetailsPage />} />
-            <Route path="*" element={<NotFoundPage />} />
-          </Routes>
-        </Suspense>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/menu" element={<MenuPage />} />
+          <Route path="/gift-boxes" element={<GiftBoxesPage />} />
+          <Route path="/functions" element={<FunctionsPage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="/visit" element={<VisitPage />} />
+          <Route path="/product/:slug" element={<ProductDetailsPage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Routes>
       </main>
       <SiteFooter />
       <FloatingWhatsAppButton />
