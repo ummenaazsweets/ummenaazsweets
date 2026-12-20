@@ -58,17 +58,23 @@ export function buildFunctionEnquiryMessage({
   quantity,
   sweetName = 'Special Gulab Jamun',
   sweetDetail = 'Made with pure khava',
+  estimatedPrice = null,
 }) {
   const safeQty = Math.max(50, Math.floor(Number(quantity) || 50));
 
-  return [
+  const lines = [
     `Hello ${BUSINESS_CONFIG.displayName},`,
     `I would like to enquire for a function / wedding:`,
     `- Sweet: ${sweetName} (${sweetDetail})`,
     `- Quantity: ${safeQty} Pieces`,
+    typeof estimatedPrice === 'number'
+      ? `- Estimated price: Approx. ${formatRupees(estimatedPrice)} (final price to be confirmed on WhatsApp)`
+      : null,
     ``,
     `Please confirm pricing, availability, and preparation timing.`,
-  ].join('\n');
+  ].filter((line) => line !== null);
+
+  return lines.join('\n');
 }
 
 export function buildAvailabilityEnquiryMessage(productName) {

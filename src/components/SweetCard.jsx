@@ -101,9 +101,9 @@ export default function SweetCard({ product, horizontal = false }) {
           </picture>
         )}
 
-        {product.badge && (
+        {product.id === 'gulab-jamun' && (
           <span className="absolute top-3.5 left-3.5 px-3.5 py-1 rounded-full bg-gold-soft text-gold border border-gold/25 text-xs sm:text-sm font-semibold shadow-sm">
-            {product.badge}
+            Bestseller
           </span>
         )}
       </div>
@@ -116,17 +116,24 @@ export default function SweetCard({ product, horizontal = false }) {
       >
         <div>
           <div className="flex items-start justify-between gap-3">
-            <h3 className="font-serif text-xl sm:text-2xl font-bold text-ivory leading-snug">
+            <h3 className="font-serif text-xl sm:text-2xl font-bold text-ivory leading-snug flex items-center gap-2">
+              <span
+                className="inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-[3px] border border-[#16a34a] bg-white"
+                title="Pure Veg"
+                aria-label="Pure Veg"
+              >
+                <span className="h-2 w-2 rounded-full bg-[#16a34a]" />
+              </span>
               <Link to={`/product/${product.slug}`} className="hover:underline">
                 {product.name}
               </Link>
             </h3>
             {showPrice && (
               <div className="text-right shrink-0">
-                <span className="font-serif text-xl sm:text-2xl font-bold text-[#fbbf24]">
+                <span className="font-serif text-2xl sm:text-3xl font-bold text-[#fbbf24]">
                   {formatRupees(unitPrice)}
                 </span>
-                <span className="block text-xs sm:text-sm text-ivory/85 -mt-0.5">
+                <span className="block text-xs sm:text-sm text-ivory/90 -mt-0.5">
                   per{' '}
                   {selectedOption === 'box'
                     ? product.boxPieces
@@ -137,6 +144,14 @@ export default function SweetCard({ product, horizontal = false }) {
               </div>
             )}
           </div>
+          {!product.hidePrice &&
+            typeof product.pricing?.box === 'number' &&
+            typeof product.pricing?.piece === 'number' && (
+              <p className="mt-1.5 text-sm sm:text-base font-semibold text-[#fbbf24]">
+                {product.name} - {formatRupees(product.pricing.box)} / box ({product.boxPieces} pcs) OR{' '}
+                {formatRupees(product.pricing.piece)} / piece
+              </p>
+            )}
           <p className="text-sm sm:text-base text-ivory/90 mt-1.5 leading-relaxed">
             {product.description}
           </p>

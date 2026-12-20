@@ -20,6 +20,6 @@
   "rewrites": [
     { "source": "/api", "destination": "/api/index.mjs" },
     { "source": "/api/(.*)", "destination": "/api/index.mjs" },
-    { "source": "/((?!api(?:/|$)|google3c13f63ef4805ab6\\.html$|robots\\.txt$|sitemap\\.xml$|llms\\.txt$).*)", "destination": "/index.html" }
+    { "source": "/((?!api(?:/|$)|google3c13f63ef4805ab6\\.html$|robots\\.txt$|sitemap\\.xml$|llms\\.txt$|favicon\\.ico$|favicon-96x96\\.png$|favicon-192x192\\.png$|apple-touch-icon\\.png$).*)", "destination": "/index.html" }
   ]
 }

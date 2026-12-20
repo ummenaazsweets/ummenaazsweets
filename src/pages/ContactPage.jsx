@@ -17,7 +17,6 @@ export default function ContactPage() {
     message: '',
   });
   const [error, setError] = useState('');
-  const [showMap, setShowMap] = useState(false);
 
   const directWaUrl = buildWhatsAppUrl(buildGeneralEnquiryMessage());
 
@@ -54,6 +53,9 @@ export default function ContactPage() {
             <p className="mt-2.5 text-ivory/85 max-w-2xl text-base sm:text-lg leading-relaxed">
               Reach us directly on WhatsApp or phone for daily sweet availability, function bookings, and pickup or delivery discussions in Kalaburagi.
             </p>
+            <p className="mt-2 text-sm sm:text-base font-semibold text-gold-soft">
+              Delivery in Kalaburagi | Pickup from Khaja Colony
+            </p>
           </div>
         </div>
       </section>
@@ -70,27 +72,29 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3">
                   <MapPin className="w-5 h-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <span className="font-semibold text-ink block">Store Address</span>
-                    <span>{BUSINESS_CONFIG.storeAddress}</span>
+                    <span className="font-serif text-lg sm:text-xl font-bold text-brand block">
+                      Shop for Pickup: Khaja Colony
+                    </span>
+                    <span className="block mt-0.5">{BUSINESS_CONFIG.storeAddress}</span>
                     <a
                       href={BUSINESS_CONFIG.googleMapsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-sm font-semibold text-brand underline mt-1"
+                      className="mt-2 min-h-[40px] px-4 py-1.5 inline-flex items-center gap-1.5 rounded-full bg-gold hover:bg-gold-dark text-white text-sm font-semibold transition-colors"
                     >
-                      <span>Open in Google Maps</span>
+                      <span>Get Directions</span>
                       <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                     </a>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <MapPin className="w-5 h-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
+                  <MapPin className="w-4 h-4 text-gold shrink-0 mt-1" aria-hidden="true" />
                   <div>
-                    <span className="font-semibold text-ink block">
-                      Manufacturer ({BUSINESS_CONFIG.manufacturer})
+                    <span className="text-xs sm:text-sm font-semibold text-ink block">
+                      Kitchen / Factory - For bulk preparation only: Ring Road ({BUSINESS_CONFIG.manufacturer})
                     </span>
-                    <span>{BUSINESS_CONFIG.manufacturerAddress}</span>
+                    <span className="text-xs sm:text-sm">{BUSINESS_CONFIG.manufacturerAddress}</span>
                   </div>
                 </div>
 
@@ -135,29 +139,28 @@ export default function ContactPage() {
               </a>
             </div>
 
-            <div className="rounded-[2rem] overflow-hidden border border-line bg-white shadow-card min-h-[220px] flex items-center justify-center">
-              {showMap ? (
-                <iframe
-                  title={`${BUSINESS_CONFIG.displayName} Location Map`}
-                  src="https://www.google.com/maps?q=17.347739,76.857004&z=16&output=embed"
-                  className="w-full h-72 border-0"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
-              ) : (
-                <div className="p-6 text-center space-y-3">
-                  <p className="font-serif text-lg font-bold text-brand">
-                    Store Location Map
-                  </p>
-                  <button
-                    type="button"
-                    onClick={() => setShowMap(true)}
-                    className="min-h-[44px] px-6 py-2 rounded-full bg-brand hover:bg-brand-dark text-white text-sm font-semibold transition-colors cursor-pointer"
-                  >
-                    Load Interactive Map
-                  </button>
-                </div>
-              )}
+            <div className="rounded-[2rem] overflow-hidden border border-line bg-white shadow-card">
+              <div className="p-4 sm:p-5 border-b border-line flex items-center justify-between gap-3">
+                <p className="font-serif text-lg font-bold text-brand">
+                  Khaja Colony Store Map
+                </p>
+                <a
+                  href={BUSINESS_CONFIG.googleMapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="min-h-[38px] px-4 py-1.5 inline-flex items-center gap-1.5 rounded-full bg-gold hover:bg-gold-dark text-white text-xs sm:text-sm font-semibold transition-colors"
+                >
+                  <span>Get Directions</span>
+                  <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                </a>
+              </div>
+              <iframe
+                title={`${BUSINESS_CONFIG.displayName} Location Map`}
+                src="https://www.google.com/maps?q=17.347739,76.857004&z=16&output=embed"
+                className="w-full h-72 border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
           </div>
 

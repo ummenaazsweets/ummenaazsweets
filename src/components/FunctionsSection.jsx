@@ -1,14 +1,18 @@
 import { useState } from 'react';
 import { Check } from 'lucide-react';
+import { PRODUCTS } from '../data/products';
 import {
   buildFunctionEnquiryMessage,
   buildWhatsAppUrl,
+  formatRupees,
 } from '../utils/whatsappBuilder';
 import WhatsAppIcon from './WhatsAppIcon';
 
 const PRESET_COUNTS = [100, 250, 500, 1000];
 const MIN_PIECES = 50;
 const MAX_PIECES = 1000;
+const BASE_PIECE_PRICE =
+  PRODUCTS.find((p) => p.id === 'gulab-jamun')?.pricing?.piece ?? 5;
 
 const FUNCTION_SWEETS = [
   {
@@ -51,12 +55,14 @@ const FUNCTION_SWEETS = [
 
 function FunctionSweetCard({ sweet }) {
   const [pieceCount, setPieceCount] = useState(200);
+  const estimatedPrice = pieceCount * BASE_PIECE_PRICE;
 
   const whatsappUrl = buildWhatsAppUrl(
     buildFunctionEnquiryMessage({
       quantity: pieceCount,
       sweetName: sweet.label,
       sweetDetail: sweet.detail,
+      estimatedPrice,
     })
   );
 
@@ -120,19 +126,45 @@ function FunctionSweetCard({ sweet }) {
         </div>
 
         <div>
-          <label
-            htmlFor={sliderId}
-            className="block text-base font-medium text-ink-soft"
-          >
-            Number of pieces
-          </label>
+          <span className="block text-base font-medium text-ink-soft">
+            Select piece count
+          </span>
           <p className="font-serif text-3xl min-[360px]:text-4xl sm:text-5xl font-bold text-ink mt-1">
             {pieceCount}{' '}
             <span className="text-2xl sm:text-3xl text-gold">pieces</span>
           </p>
         </div>
 
+        {/* Main Control: Large mobile-friendly preset buttons */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          {PRESET_COUNTS.map((count) => {
+            const active = pieceCount === count;
+            return (
+              <button
+                key={count}
+                type="button"
+                onClick={() => setPieceCount(count)}
+                aria-pressed={active}
+                className={`min-h-[52px] px-4 py-2.5 rounded-2xl text-base sm:text-lg font-bold border transition-colors cursor-pointer ${
+                  active
+                    ? 'bg-brand text-white border-brand shadow-card'
+                    : 'bg-gold-soft/75 text-ink border-gold/35 hover:bg-gold-soft hover:border-brand/50'
+                }`}
+              >
+                {count} pcs
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Secondary Control: Slider */}
         <div className="space-y-2">
+          <label
+            htmlFor={sliderId}
+            className="block text-xs font-medium text-ink-soft"
+          >
+            Or fine-tune quantity (50 to 1,000 pieces)
+          </label>
           <input
             id={sliderId}
             type="range"
@@ -150,29 +182,12 @@ function FunctionSweetCard({ sweet }) {
             <span>500 pcs</span>
             <span>1,000 pcs</span>
           </div>
+          <p className="rounded-2xl bg-surface border border-gold/30 px-4 py-2.5 text-sm sm:text-base font-semibold text-brand text-center">
+            Approx. {formatRupees(estimatedPrice)} for {pieceCount} pieces | Final price on WhatsApp
+          </p>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-          {PRESET_COUNTS.map((count) => {
-            const active = pieceCount === count;
-            return (
-              <button
-                key={count}
-                type="button"
-                onClick={() => setPieceCount(count)}
-                className={`min-h-[44px] px-3 rounded-full text-sm sm:text-base font-medium border transition-colors cursor-pointer ${
-                  active
-                    ? 'bg-brand text-white border-brand font-semibold'
-                    : 'bg-gold-soft/75 text-ink border-gold/30 hover:bg-gold-soft hover:border-brand/50'
-                }`}
-              >
-                {count} pcs
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="space-y-2 pt-1">
+        <div className="space-y-2.5 pt-1">
           <a
             href={whatsappUrl}
             target="_blank"
@@ -183,8 +198,8 @@ function FunctionSweetCard({ sweet }) {
             <span>Enquire for my function</span>
           </a>
 
-          <p className="text-xs sm:text-sm text-ink-soft text-center">
-            Opens WhatsApp with your piece count. Tap Send in WhatsApp to enquire.
+          <p className="text-xs sm:text-sm text-ink-soft text-center font-medium">
+            Order 1 day before for 500+ pcs | Same-day available up to 200 pcs | Delivery in Kalaburagi | Pickup from Khaja Colony
           </p>
         </div>
       </div>

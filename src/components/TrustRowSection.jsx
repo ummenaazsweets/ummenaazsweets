@@ -1,4 +1,4 @@
-import { Package, ShieldCheck } from 'lucide-react';
+import { Package, ShieldCheck, Star } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/business';
 import WhatsAppIcon from './WhatsAppIcon';
 
@@ -7,8 +7,23 @@ const CARD =
 
 export default function TrustRowSection() {
   return (
-    <section aria-label="Store highlights" className="bg-surface py-12 sm:py-14 border-y border-line text-ink">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+    <section aria-label="Store highlights" className="bg-surface py-10 sm:py-14 border-y border-line text-ink">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
+        <div className="rounded-2xl bg-white border border-gold/35 px-4 py-3.5 text-center shadow-xs">
+          <p className="text-sm sm:text-base font-semibold text-brand flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+            <span className="inline-flex items-center gap-1">
+              <Star className="w-4 h-4 text-gold fill-gold shrink-0" aria-hidden="true" />
+              Rated {BUSINESS_CONFIG.googleRating} on Google
+            </span>
+            <span aria-hidden="true" className="text-gold">|</span>
+            <span>FSSAI Lic No: {BUSINESS_CONFIG.fssaiNumber}</span>
+            <span aria-hidden="true" className="text-gold">|</span>
+            <span>Pure Veg</span>
+            <span aria-hidden="true" className="text-gold">|</span>
+            <span>Fresh Daily</span>
+          </p>
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           <div className={CARD}>
             <div className="w-12 h-12 rounded-full bg-brand-soft text-brand flex items-center justify-center shrink-0">
@@ -16,10 +31,10 @@ export default function TrustRowSection() {
             </div>
             <div>
               <p className="font-serif text-lg sm:text-xl font-bold text-brand">
-                FSSAI registered
+                Pure Veg • FSSAI Registered
               </p>
               <p className="text-sm sm:text-base text-ink-soft">
-                Licence No.: {BUSINESS_CONFIG.fssaiNumber}
+                FSSAI Lic No: {BUSINESS_CONFIG.fssaiNumber}
               </p>
             </div>
           </div>

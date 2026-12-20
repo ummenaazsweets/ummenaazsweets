@@ -14,7 +14,8 @@ export default function GiftBoxesPage() {
   const giftProducts = PRODUCTS.filter(
     (p) =>
       p.isAvailable &&
-      p.categories.some((c) => c === 'Gift Boxes' || c === 'Function Specials')
+      (p.id === 'gulab-jamun' ||
+        p.categories.some((c) => c === 'Gift Boxes' || c === 'Function Specials'))
   );
 
   const [form, setForm] = useState({
@@ -22,7 +23,7 @@ export default function GiftBoxesPage() {
     customerPhone: '',
     eventType: 'Wedding / Reception',
     eventDate: '',
-    sweetChoice: 'Special Gulab Jamun (Pure Khava — Bulk)',
+    sweetChoice: 'Gulab Jamun Gift Box (15 pcs) / Special Gulab Jamun',
     quantity: '100 Pieces',
     fulfilmentPreference: 'pickup',
     notes: '',
