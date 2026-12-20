@@ -16,11 +16,11 @@ export default function TrustRowSection() {
               Rated {BUSINESS_CONFIG.googleRating} on Google
             </span>
             <span aria-hidden="true" className="text-gold">|</span>
-            <span>FSSAI Lic No: {BUSINESS_CONFIG.fssaiNumber}</span>
-            <span aria-hidden="true" className="text-gold">|</span>
-            <span>Pure Veg</span>
+            <span>100% Pure Veg</span>
             <span aria-hidden="true" className="text-gold">|</span>
             <span>Fresh Daily</span>
+            <span aria-hidden="true" className="text-gold">|</span>
+            <span>Pure Khowa</span>
           </p>
         </div>
 
@@ -31,10 +31,10 @@ export default function TrustRowSection() {
             </div>
             <div>
               <p className="font-serif text-lg sm:text-xl font-bold text-brand">
-                Pure Veg • FSSAI Registered
+                100% Pure Veg
               </p>
               <p className="text-sm sm:text-base text-ink-soft">
-                FSSAI Lic No: {BUSINESS_CONFIG.fssaiNumber}
+                Made fresh daily with pure khowa
               </p>
             </div>
           </div>

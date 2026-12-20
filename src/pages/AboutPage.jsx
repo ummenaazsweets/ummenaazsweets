@@ -35,8 +35,8 @@ export default function AboutPage() {
     },
     {
       icon: ShieldCheck,
-      title: 'Pure Veg • FSSAI Registered',
-      description: `Umme Naaz Sweets is a brand of ${BUSINESS_CONFIG.manufacturer} (FSSAI Lic No: ${BUSINESS_CONFIG.fssaiNumber}).`,
+      title: '100% Pure Veg',
+      description: `Umme Naaz Sweets is a brand of ${BUSINESS_CONFIG.manufacturer}, prepared fresh daily with pure khowa.`,
     },
   ];
 
@@ -66,10 +66,10 @@ export default function AboutPage() {
           {/* Why customers trust us */}
           <div className="rounded-[2rem] bg-white p-6 sm:p-8 border border-gold/35 shadow-card">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-gold">
-              Pure Veg • FSSAI Registered
+              100% Pure Veg • Fresh Daily
             </p>
             <p className="font-serif text-xl sm:text-2xl font-bold text-brand mt-1">
-              Why customers trust us: FSSAI Lic No: {BUSINESS_CONFIG.fssaiNumber}, Fresh Daily
+              Why customers trust us: Fresh Daily, Pure Khowa, Rated {BUSINESS_CONFIG.googleRating} on Google
             </p>
           </div>
 
@@ -129,7 +129,7 @@ export default function AboutPage() {
                 <Building2 className="w-5 h-5" aria-hidden="true" />
               </div>
               <h2 className="font-serif text-2xl font-bold text-brand">
-                Manufacturing &amp; Registration
+                Craft &amp; Quality
               </h2>
               <p className="text-sm sm:text-base text-ink-soft leading-relaxed">
                 <strong>Brand Parent:</strong> Umme Naaz Sweets is a brand of {BUSINESS_CONFIG.manufacturer}
@@ -138,7 +138,7 @@ export default function AboutPage() {
                 <strong>Prepared In:</strong> {BUSINESS_CONFIG.manufacturerAddress}
               </p>
               <p className="text-sm sm:text-base text-ink-soft">
-                <strong>FSSAI Lic No:</strong> {BUSINESS_CONFIG.fssaiNumber}
+                <strong>Quality:</strong> 100% Pure Veg, prepared fresh daily with pure khowa
               </p>
             </div>
           </div>

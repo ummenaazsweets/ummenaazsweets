@@ -11,7 +11,6 @@ export const BUSINESS_CONFIG = {
   whatsappNumber: '917411091123',
   whatsappDisplay: '+91 7411091123',
   whatsappBaseUrl: 'https://wa.me/917411091123',
-  fssaiNumber: '21216203000238',
   googleRating: '5.0',
   storeAddress: 'Hagarga Cross, Kalaburagi, Karnataka',
   locationNote: 'Message on WhatsApp for exact pickup location',

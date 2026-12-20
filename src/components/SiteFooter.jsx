@@ -49,10 +49,7 @@ export default function SiteFooter() {
         <div className="mt-8 pt-6 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-ivory/80">
           <div className="flex flex-wrap items-center gap-2.5">
             <p className="inline-flex w-fit rounded-full border border-gold/65 bg-gold/15 px-4 py-1.5 text-sm font-semibold text-gold-soft">
-              Pure Veg | FSSAI Registered
-            </p>
-            <p className="inline-flex w-fit rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium text-ivory">
-              FSSAI Lic No: {BUSINESS_CONFIG.fssaiNumber}
+              100% Pure Veg • Made Fresh Daily
             </p>
           </div>
           <p>

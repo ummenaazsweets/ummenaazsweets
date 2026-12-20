@@ -92,7 +92,7 @@ async function prerender() {
       path: '/about',
       title: 'About Umme Naaz Sweets (Naaz Confectionery) — Kalaburagi',
       description:
-        'Umme Naaz Sweets is a brand of Naaz Confectionery, Kalaburagi. Fresh daily mithai made with pure khowa, FSSAI Lic No: 21216203000238.',
+        'Umme Naaz Sweets is a brand of Naaz Confectionery, Kalaburagi. Fresh daily pure-veg mithai made with pure khowa.',
     },
     {
       path: '/contact',

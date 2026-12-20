@@ -228,7 +228,7 @@ export default function ProductDetailsPage() {
               <p className="inline-flex items-center gap-1.5 text-xs text-ink-soft">
                 <ShieldCheck className="w-4 h-4 text-gold shrink-0" aria-hidden="true" />
                 <span>
-                  Prepared by {BUSINESS_CONFIG.manufacturer} • FSSAI {BUSINESS_CONFIG.fssaiNumber}
+                  Prepared fresh daily by {BUSINESS_CONFIG.manufacturer} • 100% Pure Veg
                 </span>
               </p>
             </div>

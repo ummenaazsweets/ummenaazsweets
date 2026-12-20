@@ -75,7 +75,7 @@ export default function VisitSection() {
                 </p>
                 <p className="inline-flex items-center gap-1.5 text-sm font-medium text-ink mt-1">
                   <ShieldCheck className="w-4 h-4 text-gold" aria-hidden="true" />
-                  <span>FSSAI Lic No: {BUSINESS_CONFIG.fssaiNumber}</span>
+                  <span>100% Pure Veg • Made Fresh Daily</span>
                 </p>
               </div>
             </div>

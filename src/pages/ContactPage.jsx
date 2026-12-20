@@ -107,8 +107,8 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3">
                   <ShieldCheck className="w-5 h-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <span className="font-semibold text-ink block">FSSAI Lic No.</span>
-                    <span>{BUSINESS_CONFIG.fssaiNumber}</span>
+                    <span className="font-semibold text-ink block">Quality</span>
+                    <span>100% Pure Veg • Made Fresh Daily</span>
                   </div>
                 </div>
               </div>
