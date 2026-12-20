@@ -199,7 +199,7 @@ function FunctionSweetCard({ sweet }) {
           </a>
 
           <p className="text-xs sm:text-sm text-ink-soft text-center font-medium">
-            Order 1 day before for 500+ pcs | Same-day available up to 200 pcs | Delivery in Kalaburagi | Pickup near Hagarga Cross, Kalaburagi (Exact location on WhatsApp)
+            Order 1 day before for 500+ pcs | Same-day available up to 200 pcs | Delivery in Kalaburagi
           </p>
         </div>
       </div>

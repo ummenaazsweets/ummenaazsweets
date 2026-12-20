@@ -1,17 +1,12 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Clock, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, Clock, Phone } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/business';
-import {
-  buildGeneralEnquiryMessage,
-  buildLocationEnquiryMessage,
-  buildWhatsAppUrl,
-} from '../utils/whatsappBuilder';
+import { buildGeneralEnquiryMessage, buildWhatsAppUrl } from '../utils/whatsappBuilder';
 import LogoMark from './LogoMark';
 import WhatsAppIcon from './WhatsAppIcon';
 
 export default function HeroSection() {
   const whatsappUrl = buildWhatsAppUrl(buildGeneralEnquiryMessage());
-  const locationWaUrl = buildWhatsAppUrl(buildLocationEnquiryMessage());
 
   return (
     <section id="top" className="bg-ivory pt-3 pb-6 sm:pt-6 sm:pb-10">
@@ -57,7 +52,7 @@ export default function HeroSection() {
             </div>
 
             <p className="text-sm sm:text-base font-medium text-gold-soft">
-              Hagarga Cross, Kalaburagi | Open Today: 10 AM - 10 PM
+              Open Today: 10 AM - 10 PM
             </p>
 
             {/* Quick contact row */}
@@ -68,16 +63,6 @@ export default function HeroSection() {
               >
                 <Phone className="w-4 h-4 shrink-0 text-[#fbbf24]" aria-hidden="true" />
                 <span>Call us: {BUSINESS_CONFIG.phoneDisplay}</span>
-              </a>
-
-              <a
-                href={locationWaUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 min-h-[42px] px-4 py-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-ivory font-medium transition-colors shrink-0"
-              >
-                <MapPin className="w-4 h-4 shrink-0 text-[#fbbf24]" aria-hidden="true" />
-                <span>Ask Exact Location</span>
               </a>
 
               <span className="inline-flex items-center gap-2 min-h-[40px] text-ivory/85">

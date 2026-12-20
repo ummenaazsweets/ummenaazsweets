@@ -1,11 +1,10 @@
 import { useState } from 'react';
-import { Clock, MapPin, Phone, ShieldCheck } from 'lucide-react';
+import { Clock, Phone, ShieldCheck } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/business';
 import { logEnquiryToServer } from '../services/enquiryApi';
 import {
   buildContactEnquiryMessage,
   buildGeneralEnquiryMessage,
-  buildLocationEnquiryMessage,
   buildWhatsAppUrl,
 } from '../utils/whatsappBuilder';
 import WhatsAppIcon from '../components/WhatsAppIcon';
@@ -20,7 +19,6 @@ export default function ContactPage() {
   const [error, setError] = useState('');
 
   const directWaUrl = buildWhatsAppUrl(buildGeneralEnquiryMessage());
-  const locationWaUrl = buildWhatsAppUrl(buildLocationEnquiryMessage());
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -53,10 +51,7 @@ export default function ContactPage() {
               Contact {BUSINESS_CONFIG.displayName}
             </h1>
             <p className="mt-2.5 text-ivory/85 max-w-2xl text-base sm:text-lg leading-relaxed">
-              Reach us directly on WhatsApp or phone for daily sweet availability, function bookings, and pickup or delivery discussions in Kalaburagi.
-            </p>
-            <p className="mt-2 text-sm sm:text-base font-semibold text-gold-soft">
-              Delivery in Kalaburagi | Pickup near Hagarga Cross, Kalaburagi
+              Reach us directly on WhatsApp or phone for daily sweet availability, function bookings, and delivery discussions in Kalaburagi.
             </p>
           </div>
         </div>
@@ -71,18 +66,6 @@ export default function ContactPage() {
               </h2>
 
               <div className="space-y-4 text-sm sm:text-base text-ink-soft">
-                <div className="flex items-start gap-3">
-                  <MapPin className="w-5 h-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
-                  <div>
-                    <span className="font-serif text-lg sm:text-xl font-bold text-brand block">
-                      {BUSINESS_CONFIG.storeAddress}
-                    </span>
-                    <span className="block mt-0.5">
-                      Message us on WhatsApp for the exact pickup location
-                    </span>
-                  </div>
-                </div>
-
                 <div className="flex items-start gap-3">
                   <Phone className="w-5 h-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
@@ -121,32 +104,6 @@ export default function ContactPage() {
               >
                 <WhatsAppIcon className="w-5 h-5" />
                 <span>Chat on WhatsApp</span>
-              </a>
-            </div>
-
-            <div className="rounded-[2rem] border border-line bg-white p-6 sm:p-8 shadow-card space-y-4">
-              <div className="flex items-start gap-3">
-                <div className="w-11 h-11 rounded-full bg-gold-soft text-brand flex items-center justify-center shrink-0">
-                  <MapPin className="w-5 h-5" aria-hidden="true" />
-                </div>
-                <div>
-                  <h2 className="font-serif text-xl font-bold text-brand">
-                    {BUSINESS_CONFIG.storeAddress}
-                  </h2>
-                  <p className="text-sm sm:text-base text-ink-soft mt-1">
-                    Message us on WhatsApp for the exact pickup location
-                  </p>
-                </div>
-              </div>
-
-              <a
-                href={locationWaUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full min-h-[48px] px-6 py-3 inline-flex items-center justify-center gap-2 rounded-full bg-whatsapp hover:bg-whatsapp-dark text-white text-base font-semibold shadow-whatsapp transition-colors"
-              >
-                <WhatsAppIcon className="w-5 h-5 shrink-0" />
-                <span>Ask Exact Location on WhatsApp</span>
               </a>
             </div>
           </div>

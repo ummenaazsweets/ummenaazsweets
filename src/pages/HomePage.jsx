@@ -201,7 +201,7 @@ export default function HomePage() {
                 Visit Our Shop
               </h2>
               <p className="text-base text-ink-soft mt-2 leading-relaxed">
-                Hagarga Cross, Kalaburagi — check daily timings (10 AM - 10 PM), phone contact, and message us on WhatsApp for the exact pickup location.
+                Check our daily timings (10 AM - 10 PM), phone contact, or message us directly on WhatsApp.
               </p>
             </div>
 

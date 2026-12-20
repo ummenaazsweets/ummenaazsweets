@@ -2,24 +2,18 @@ import { Link } from 'react-router-dom';
 import {
   Building2,
   Clock,
-  MapPin,
   Package,
   ShieldCheck,
   Sparkles,
   Store,
 } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/business';
-import {
-  buildGeneralEnquiryMessage,
-  buildLocationEnquiryMessage,
-  buildWhatsAppUrl,
-} from '../utils/whatsappBuilder';
+import { buildGeneralEnquiryMessage, buildWhatsAppUrl } from '../utils/whatsappBuilder';
 import LogoMark from '../components/LogoMark';
 import WhatsAppIcon from '../components/WhatsAppIcon';
 
 export default function AboutPage() {
   const generalWaUrl = buildWhatsAppUrl(buildGeneralEnquiryMessage());
-  const locationWaUrl = buildWhatsAppUrl(buildLocationEnquiryMessage());
 
   const highlights = [
     {
@@ -107,10 +101,6 @@ export default function AboutPage() {
                 <strong>Store Name:</strong> {BUSINESS_CONFIG.businessName} (a brand of {BUSINESS_CONFIG.manufacturer})
               </p>
               <p className="text-sm sm:text-base text-ink-soft leading-relaxed flex items-start gap-2">
-                <MapPin className="w-4 h-4 text-gold shrink-0 mt-1" aria-hidden="true" />
-                <span>{BUSINESS_CONFIG.storeAddress}</span>
-              </p>
-              <p className="text-sm sm:text-base text-ink-soft leading-relaxed flex items-start gap-2">
                 <Clock className="w-4 h-4 text-gold shrink-0 mt-1" aria-hidden="true" />
                 <span>
                   <strong>Timings:</strong> {BUSINESS_CONFIG.openingHours}
@@ -134,38 +124,10 @@ export default function AboutPage() {
               <p className="text-sm sm:text-base text-ink-soft leading-relaxed">
                 <strong>Brand Parent:</strong> Umme Naaz Sweets is a brand of {BUSINESS_CONFIG.manufacturer}
               </p>
-              <p className="text-sm sm:text-base text-ink-soft leading-relaxed">
-                <strong>Prepared In:</strong> {BUSINESS_CONFIG.manufacturerAddress}
-              </p>
               <p className="text-sm sm:text-base text-ink-soft">
                 <strong>Quality:</strong> 100% Pure Veg, prepared fresh daily with pure khowa
               </p>
             </div>
-          </div>
-
-          {/* Pickup Location Card */}
-          <div className="rounded-[2rem] border border-line bg-white p-6 sm:p-8 shadow-card flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="space-y-1">
-              <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-gold">
-                <MapPin className="w-4 h-4" aria-hidden="true" />
-                <span>Pickup Location</span>
-              </div>
-              <h2 className="font-serif text-xl sm:text-2xl font-bold text-brand">
-                {BUSINESS_CONFIG.storeAddress}
-              </h2>
-              <p className="text-sm sm:text-base text-ink-soft">
-                Message us on WhatsApp for the exact pickup location
-              </p>
-            </div>
-            <a
-              href={locationWaUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-fit min-h-[46px] px-6 py-2.5 inline-flex items-center gap-2 rounded-full bg-whatsapp hover:bg-whatsapp-dark text-white text-sm sm:text-base font-semibold shadow-whatsapp transition-colors shrink-0"
-            >
-              <WhatsAppIcon className="w-4 h-4 shrink-0" />
-              <span>Ask Exact Location on WhatsApp</span>
-            </a>
           </div>
 
           <div className="rounded-[2rem] bg-surface border border-line p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">

@@ -3,7 +3,6 @@ export const BUSINESS_CONFIG = {
   displayName: 'Umme Naaz Sweets',
   packagingName: 'Umme Naaz Sweet',
   manufacturer: 'Naaz Confectionery',
-  manufacturerAddress: 'Kalaburagi, Karnataka',
   category:
     'Traditional Indian Sweets, Mithai, Indian Confectionery, Festive Sweets, Sweet Gift Boxes',
   phoneDisplay: '+91 7411091123',
@@ -12,8 +11,6 @@ export const BUSINESS_CONFIG = {
   whatsappDisplay: '+91 7411091123',
   whatsappBaseUrl: 'https://wa.me/917411091123',
   googleRating: '5.0',
-  storeAddress: 'Hagarga Cross, Kalaburagi, Karnataka',
-  locationNote: 'Message on WhatsApp for exact pickup location',
   openingHours: 'Open Daily 10 AM - 10 PM',
   // Note: Owner to provide contact email if available
   email: '',

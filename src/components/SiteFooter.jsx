@@ -22,10 +22,10 @@ export default function SiteFooter() {
                 {BUSINESS_CONFIG.displayName}
               </p>
               <p className="text-sm sm:text-base text-ivory/85 mt-0.5">
-                Umme Naaz Sweets is a brand of {BUSINESS_CONFIG.manufacturer} • {BUSINESS_CONFIG.manufacturerAddress}
+                Umme Naaz Sweets is a brand of {BUSINESS_CONFIG.manufacturer}
               </p>
               <p className="text-sm text-gold-soft font-medium mt-1">
-                Hagarga Cross, Kalaburagi | {BUSINESS_CONFIG.openingHours} | Call:{' '}
+                {BUSINESS_CONFIG.openingHours} | Call:{' '}
                 <a href={BUSINESS_CONFIG.phoneHref} className="underline hover:text-white">
                   {BUSINESS_CONFIG.phoneDisplay}
                 </a>

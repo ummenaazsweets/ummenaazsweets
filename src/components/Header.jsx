@@ -1,7 +1,6 @@
 import { Link, NavLink } from 'react-router-dom';
-import { MapPin } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/business';
-import { buildLocationEnquiryMessage, buildWhatsAppUrl } from '../utils/whatsappBuilder';
 import LogoMark from './LogoMark';
 
 const NAV_LINKS = [
@@ -56,13 +55,11 @@ export default function Header() {
           </nav>
 
           <a
-            href={buildWhatsAppUrl(buildLocationEnquiryMessage())}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={BUSINESS_CONFIG.phoneHref}
             className="min-h-[40px] px-4 sm:px-5 inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-full bg-white hover:bg-surface text-ink border border-line text-sm font-semibold transition-colors shrink-0"
           >
-            <MapPin className="w-4 h-4 text-gold shrink-0" aria-hidden="true" />
-            <span>Ask Location</span>
+            <Phone className="w-4 h-4 text-gold shrink-0" aria-hidden="true" />
+            <span>Call Now</span>
           </a>
         </div>
 

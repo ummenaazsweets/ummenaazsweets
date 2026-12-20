@@ -21,7 +21,7 @@ function applyRouteSeo(template, { path: routePath, title, description, image })
   const safeTitle = escapeHtml(title);
   const safeDesc = escapeHtml(description);
   const safeUrl = escapeHtml(canonicalUrl);
-  const safeImage = escapeHtml(image ? `${SITE_URL}${image}` : `${SITE_URL}/images/hero-gulab-jamun.png`);
+  const safeImage = escapeHtml(image ? `${SITE_URL}${image}` : `${SITE_URL}/images/og-brand-logo.png`);
 
   return template
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${safeTitle}</title>`)
@@ -66,13 +66,13 @@ async function prerender() {
   const staticRoutes = [
     {
       path: '/',
-      title: 'Umme Naaz Sweets | Famous Gulab Jamun & Traditional Sweets - Hagarga Cross, Kalaburagi',
+      title: 'Umme Naaz Sweets | Famous Gulab Jamun & Traditional Sweets — Kalaburagi',
       description:
-        'Umme Naaz Sweets near Hagarga Cross, Kalaburagi - Famous Gulab Jamun, Kalakand, Balushahi & more. Fresh daily, bulk & function orders. Order on WhatsApp +91 7411091123',
+        'Umme Naaz Sweets in Kalaburagi - Famous Gulab Jamun, Kalakand, Balushahi & more. Fresh daily, bulk & function orders. Order on WhatsApp +91 7411091123',
     },
     {
       path: '/menu',
-      title: 'Menu & Prices | Umme Naaz Sweets — Hagarga Cross, Kalaburagi',
+      title: 'Menu & Prices | Umme Naaz Sweets — Kalaburagi',
       description:
         'Browse our sweets menu with prices: Gulab Jamun, Kalakand, Balushahi, Soan Papdi, Special Gulab Jamun, and Special Balushahi. Order by piece or box on WhatsApp.',
     },
@@ -96,23 +96,22 @@ async function prerender() {
     },
     {
       path: '/contact',
-      title: 'Contact & Store Hours | Umme Naaz Sweets — Hagarga Cross, Kalaburagi',
+      title: 'Contact & Store Hours | Umme Naaz Sweets — Kalaburagi',
       description:
-        'Umme Naaz Sweets near Hagarga Cross, Kalaburagi (Open Daily 10 AM - 10 PM). Call or WhatsApp +91 7411091123 for exact pickup location and delivery.',
+        'Umme Naaz Sweets (Open Daily 10 AM - 10 PM). Call or WhatsApp +91 7411091123 for sweet availability and orders.',
     },
     {
       path: '/visit',
-      title: 'Visit & Pickup Info | Umme Naaz Sweets — Hagarga Cross, Kalaburagi',
+      title: 'Store Hours & Contact | Umme Naaz Sweets — Kalaburagi',
       description:
-        'Opening hours (10 AM - 10 PM daily) and WhatsApp contact (+91 7411091123) for exact pickup location near Hagarga Cross, Kalaburagi.',
+        'Opening hours (10 AM - 10 PM daily) and WhatsApp contact (+91 7411091123) for Umme Naaz Sweets.',
     },
   ];
 
   const productRoutes = PRODUCTS.map((product) => ({
     path: `/product/${product.slug}`,
-    title: `${product.name} | Umme Naaz Sweets — Hagarga Cross, Kalaburagi`,
+    title: `${product.name} | Umme Naaz Sweets — Kalaburagi`,
     description: `${product.description} Enquire on WhatsApp +91 7411091123 at Umme Naaz Sweets, Kalaburagi.`,
-    image: product.image || undefined,
   }));
 
   const allRoutes = [...staticRoutes, ...productRoutes];
