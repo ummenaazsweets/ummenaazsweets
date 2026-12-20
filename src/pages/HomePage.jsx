@@ -21,7 +21,7 @@ export default function HomePage() {
     <>
       <HeroSection />
 
-      {/* Bestsellers in Khaja Colony (3 cards, Gulab Jamun #1) */}
+      {/* Bestsellers in Kalaburagi (3 cards, Gulab Jamun #1) */}
       <section className="py-10 sm:py-14 bg-surface border-y border-line">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
@@ -30,7 +30,7 @@ export default function HomePage() {
                 Customer favourites
               </p>
               <h2 className="font-serif text-2xl sm:text-4xl font-bold text-brand mt-1">
-                Bestsellers in Khaja Colony
+                Bestsellers in Kalaburagi
               </h2>
             </div>
             <Link
@@ -201,7 +201,7 @@ export default function HomePage() {
                 Visit Our Shop
               </h2>
               <p className="text-base text-ink-soft mt-2 leading-relaxed">
-                Find our Noorani Mohalla, Khaja Colony store address, daily timings (10 AM - 10 PM), phone contact, and Google Maps directions.
+                Hagarga Cross, Kalaburagi — check daily timings (10 AM - 10 PM), phone contact, and message us on WhatsApp for the exact pickup location.
               </p>
             </div>
 

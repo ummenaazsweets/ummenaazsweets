@@ -66,13 +66,13 @@ async function prerender() {
   const staticRoutes = [
     {
       path: '/',
-      title: 'Umme Naaz Sweets | Famous Gulab Jamun & Traditional Sweets - Khaja Colony, Kalaburagi',
+      title: 'Umme Naaz Sweets | Famous Gulab Jamun & Traditional Sweets - Hagarga Cross, Kalaburagi',
       description:
-        'Umme Naaz Sweets in Khaja Colony, Kalaburagi - Famous Gulab Jamun, Kalakand, Balushahi & more. Fresh daily, bulk & function orders. Order on WhatsApp +91 7411091123',
+        'Umme Naaz Sweets near Hagarga Cross, Kalaburagi - Famous Gulab Jamun, Kalakand, Balushahi & more. Fresh daily, bulk & function orders. Order on WhatsApp +91 7411091123',
     },
     {
       path: '/menu',
-      title: 'Menu & Prices | Umme Naaz Sweets — Khaja Colony, Kalaburagi',
+      title: 'Menu & Prices | Umme Naaz Sweets — Hagarga Cross, Kalaburagi',
       description:
         'Browse our sweets menu with prices: Gulab Jamun, Kalakand, Balushahi, Soan Papdi, Special Gulab Jamun, and Special Balushahi. Order by piece or box on WhatsApp.',
     },
@@ -96,21 +96,21 @@ async function prerender() {
     },
     {
       path: '/contact',
-      title: 'Contact & Store Hours | Umme Naaz Sweets — Khaja Colony, Kalaburagi',
+      title: 'Contact & Store Hours | Umme Naaz Sweets — Hagarga Cross, Kalaburagi',
       description:
-        'Visit Umme Naaz Sweets at Noorani Mohalla, Khaja Colony, Kalaburagi (Open Daily 10 AM - 10 PM) or call/WhatsApp +91 7411091123 for pickup and delivery.',
+        'Umme Naaz Sweets near Hagarga Cross, Kalaburagi (Open Daily 10 AM - 10 PM). Call or WhatsApp +91 7411091123 for exact pickup location and delivery.',
     },
     {
       path: '/visit',
-      title: 'Visit Our Store | Umme Naaz Sweets — Khaja Colony, Kalaburagi',
+      title: 'Visit & Pickup Info | Umme Naaz Sweets — Hagarga Cross, Kalaburagi',
       description:
-        'Directions, opening hours (10 AM - 10 PM daily), and phone contact for Umme Naaz Sweets in Noorani Mohalla, Khaja Colony, Kalaburagi.',
+        'Opening hours (10 AM - 10 PM daily) and WhatsApp contact (+91 7411091123) for exact pickup location near Hagarga Cross, Kalaburagi.',
     },
   ];
 
   const productRoutes = PRODUCTS.map((product) => ({
     path: `/product/${product.slug}`,
-    title: `${product.name} | Umme Naaz Sweets — Khaja Colony, Kalaburagi`,
+    title: `${product.name} | Umme Naaz Sweets — Hagarga Cross, Kalaburagi`,
     description: `${product.description} Enquire on WhatsApp +91 7411091123 at Umme Naaz Sweets, Kalaburagi.`,
     image: product.image || undefined,
   }));

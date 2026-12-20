@@ -1,10 +1,11 @@
 import { useState } from 'react';
-import { Clock, ExternalLink, MapPin, Phone, ShieldCheck } from 'lucide-react';
+import { Clock, MapPin, Phone, ShieldCheck } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/business';
 import { logEnquiryToServer } from '../services/enquiryApi';
 import {
   buildContactEnquiryMessage,
   buildGeneralEnquiryMessage,
+  buildLocationEnquiryMessage,
   buildWhatsAppUrl,
 } from '../utils/whatsappBuilder';
 import WhatsAppIcon from '../components/WhatsAppIcon';
@@ -19,6 +20,7 @@ export default function ContactPage() {
   const [error, setError] = useState('');
 
   const directWaUrl = buildWhatsAppUrl(buildGeneralEnquiryMessage());
+  const locationWaUrl = buildWhatsAppUrl(buildLocationEnquiryMessage());
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -54,7 +56,7 @@ export default function ContactPage() {
               Reach us directly on WhatsApp or phone for daily sweet availability, function bookings, and pickup or delivery discussions in Kalaburagi.
             </p>
             <p className="mt-2 text-sm sm:text-base font-semibold text-gold-soft">
-              Delivery in Kalaburagi | Pickup from Khaja Colony
+              Delivery in Kalaburagi | Pickup near Hagarga Cross, Kalaburagi
             </p>
           </div>
         </div>
@@ -73,28 +75,11 @@ export default function ContactPage() {
                   <MapPin className="w-5 h-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
                     <span className="font-serif text-lg sm:text-xl font-bold text-brand block">
-                      Shop for Pickup: Khaja Colony
+                      {BUSINESS_CONFIG.storeAddress}
                     </span>
-                    <span className="block mt-0.5">{BUSINESS_CONFIG.storeAddress}</span>
-                    <a
-                      href={BUSINESS_CONFIG.googleMapsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-2 min-h-[40px] px-4 py-1.5 inline-flex items-center gap-1.5 rounded-full bg-gold hover:bg-gold-dark text-white text-sm font-semibold transition-colors"
-                    >
-                      <span>Get Directions</span>
-                      <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                    </a>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <MapPin className="w-4 h-4 text-gold shrink-0 mt-1" aria-hidden="true" />
-                  <div>
-                    <span className="text-xs sm:text-sm font-semibold text-ink block">
-                      Kitchen / Factory - For bulk preparation only: Ring Road ({BUSINESS_CONFIG.manufacturer})
+                    <span className="block mt-0.5">
+                      Message us on WhatsApp for the exact pickup location
                     </span>
-                    <span className="text-xs sm:text-sm">{BUSINESS_CONFIG.manufacturerAddress}</span>
                   </div>
                 </div>
 
@@ -122,7 +107,7 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3">
                   <ShieldCheck className="w-5 h-5 text-gold shrink-0 mt-0.5" aria-hidden="true" />
                   <div>
-                    <span className="font-semibold text-ink block">FSSAI Licence No.</span>
+                    <span className="font-semibold text-ink block">FSSAI Lic No.</span>
                     <span>{BUSINESS_CONFIG.fssaiNumber}</span>
                   </div>
                 </div>
@@ -139,28 +124,30 @@ export default function ContactPage() {
               </a>
             </div>
 
-            <div className="rounded-[2rem] overflow-hidden border border-line bg-white shadow-card">
-              <div className="p-4 sm:p-5 border-b border-line flex items-center justify-between gap-3">
-                <p className="font-serif text-lg font-bold text-brand">
-                  Khaja Colony Store Map
-                </p>
-                <a
-                  href={BUSINESS_CONFIG.googleMapsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="min-h-[38px] px-4 py-1.5 inline-flex items-center gap-1.5 rounded-full bg-gold hover:bg-gold-dark text-white text-xs sm:text-sm font-semibold transition-colors"
-                >
-                  <span>Get Directions</span>
-                  <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                </a>
+            <div className="rounded-[2rem] border border-line bg-white p-6 sm:p-8 shadow-card space-y-4">
+              <div className="flex items-start gap-3">
+                <div className="w-11 h-11 rounded-full bg-gold-soft text-brand flex items-center justify-center shrink-0">
+                  <MapPin className="w-5 h-5" aria-hidden="true" />
+                </div>
+                <div>
+                  <h2 className="font-serif text-xl font-bold text-brand">
+                    {BUSINESS_CONFIG.storeAddress}
+                  </h2>
+                  <p className="text-sm sm:text-base text-ink-soft mt-1">
+                    Message us on WhatsApp for the exact pickup location
+                  </p>
+                </div>
               </div>
-              <iframe
-                title={`${BUSINESS_CONFIG.displayName} Location Map`}
-                src="https://www.google.com/maps?q=17.347739,76.857004&z=16&output=embed"
-                className="w-full h-72 border-0"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
+
+              <a
+                href={locationWaUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full min-h-[48px] px-6 py-3 inline-flex items-center justify-center gap-2 rounded-full bg-whatsapp hover:bg-whatsapp-dark text-white text-base font-semibold shadow-whatsapp transition-colors"
+              >
+                <WhatsAppIcon className="w-5 h-5 shrink-0" />
+                <span>Ask Exact Location on WhatsApp</span>
+              </a>
             </div>
           </div>
 

@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import {
   Building2,
   Clock,
-  ExternalLink,
   MapPin,
   Package,
   ShieldCheck,
@@ -10,12 +9,17 @@ import {
   Store,
 } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/business';
-import { buildGeneralEnquiryMessage, buildWhatsAppUrl } from '../utils/whatsappBuilder';
+import {
+  buildGeneralEnquiryMessage,
+  buildLocationEnquiryMessage,
+  buildWhatsAppUrl,
+} from '../utils/whatsappBuilder';
 import LogoMark from '../components/LogoMark';
 import WhatsAppIcon from '../components/WhatsAppIcon';
 
 export default function AboutPage() {
   const generalWaUrl = buildWhatsAppUrl(buildGeneralEnquiryMessage());
+  const locationWaUrl = buildWhatsAppUrl(buildLocationEnquiryMessage());
 
   const highlights = [
     {
@@ -131,7 +135,7 @@ export default function AboutPage() {
                 <strong>Brand Parent:</strong> Umme Naaz Sweets is a brand of {BUSINESS_CONFIG.manufacturer}
               </p>
               <p className="text-sm sm:text-base text-ink-soft leading-relaxed">
-                <strong>Manufacturing Unit (Bulk Preparation):</strong> {BUSINESS_CONFIG.manufacturerAddress}
+                <strong>Prepared In:</strong> {BUSINESS_CONFIG.manufacturerAddress}
               </p>
               <p className="text-sm sm:text-base text-ink-soft">
                 <strong>FSSAI Lic No:</strong> {BUSINESS_CONFIG.fssaiNumber}
@@ -139,34 +143,29 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Khaja Colony Google Map Embed */}
-          <div className="rounded-[2rem] overflow-hidden border border-line bg-white shadow-card">
-            <div className="p-5 sm:p-6 border-b border-line flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <div>
-                <h2 className="font-serif text-xl sm:text-2xl font-bold text-brand">
-                  Find Us in Khaja Colony, Kalaburagi
-                </h2>
-                <p className="text-sm text-ink-soft mt-0.5">
-                  {BUSINESS_CONFIG.storeAddress}
-                </p>
+          {/* Pickup Location Card */}
+          <div className="rounded-[2rem] border border-line bg-white p-6 sm:p-8 shadow-card flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-gold">
+                <MapPin className="w-4 h-4" aria-hidden="true" />
+                <span>Pickup Location</span>
               </div>
-              <a
-                href={BUSINESS_CONFIG.googleMapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-fit min-h-[42px] px-5 py-2 inline-flex items-center gap-2 rounded-full bg-gold hover:bg-gold-dark text-white text-sm font-semibold transition-colors"
-              >
-                <span>Get Directions</span>
-                <ExternalLink className="w-4 h-4 shrink-0" aria-hidden="true" />
-              </a>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-brand">
+                {BUSINESS_CONFIG.storeAddress}
+              </h2>
+              <p className="text-sm sm:text-base text-ink-soft">
+                Message us on WhatsApp for the exact pickup location
+              </p>
             </div>
-            <iframe
-              title={`${BUSINESS_CONFIG.displayName} Khaja Colony Location Map`}
-              src="https://www.google.com/maps?q=17.347739,76.857004&z=16&output=embed"
-              className="w-full h-72 sm:h-80 border-0"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
+            <a
+              href={locationWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-fit min-h-[46px] px-6 py-2.5 inline-flex items-center gap-2 rounded-full bg-whatsapp hover:bg-whatsapp-dark text-white text-sm sm:text-base font-semibold shadow-whatsapp transition-colors shrink-0"
+            >
+              <WhatsAppIcon className="w-4 h-4 shrink-0" />
+              <span>Ask Exact Location on WhatsApp</span>
+            </a>
           </div>
 
           <div className="rounded-[2rem] bg-surface border border-line p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">

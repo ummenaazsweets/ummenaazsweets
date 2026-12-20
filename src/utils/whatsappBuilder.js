@@ -20,6 +20,10 @@ export function buildGeneralEnquiryMessage() {
 
 export const buildGeneralGreetingMessage = buildGeneralEnquiryMessage;
 
+export function buildLocationEnquiryMessage() {
+  return 'Hi Umme Naaz Sweets, please share your exact pickup location near Hagarga Cross, Kalaburagi.';
+}
+
 export function buildProductEnquiryMessage({ product, option, quantity }) {
   const safeQty = Math.max(1, Math.floor(Number(quantity) || 1));
   const packLabel = option === 'box' ? 'Box' : 'Piece';

@@ -215,7 +215,7 @@ export default function GiftBoxesPage() {
                   onChange={(e) => setForm({ ...form, fulfilmentPreference: e.target.value })}
                   className="w-full min-h-[46px] px-4 rounded-2xl border border-line bg-ivory text-ink focus:border-brand"
                 >
-                  <option value="pickup">Store Pickup (Noorani Mohalla, Kalaburagi)</option>
+                  <option value="pickup">Store Pickup near Hagarga Cross, Kalaburagi (Exact location on WhatsApp)</option>
                   <option value="delivery">Discuss Local Delivery</option>
                   <option value="undecided">Undecided — Discuss on WhatsApp</option>
                 </select>

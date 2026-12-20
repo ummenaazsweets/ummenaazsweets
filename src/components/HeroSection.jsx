@@ -1,12 +1,17 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Clock, MapPin, Phone } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/business';
-import { buildGeneralEnquiryMessage, buildWhatsAppUrl } from '../utils/whatsappBuilder';
+import {
+  buildGeneralEnquiryMessage,
+  buildLocationEnquiryMessage,
+  buildWhatsAppUrl,
+} from '../utils/whatsappBuilder';
 import LogoMark from './LogoMark';
 import WhatsAppIcon from './WhatsAppIcon';
 
 export default function HeroSection() {
   const whatsappUrl = buildWhatsAppUrl(buildGeneralEnquiryMessage());
+  const locationWaUrl = buildWhatsAppUrl(buildLocationEnquiryMessage());
 
   return (
     <section id="top" className="bg-ivory pt-3 pb-6 sm:pt-6 sm:pb-10">
@@ -22,7 +27,7 @@ export default function HeroSection() {
             <div className="flex items-start sm:items-center gap-3 sm:gap-4">
               <LogoMark className="h-10 sm:h-14 w-auto shrink-0 mt-1 sm:mt-0" framed />
               <h1 className="font-serif text-2xl sm:text-4xl lg:text-[2.65rem] font-bold text-[#fbbf24] leading-[1.15]">
-                Gulab Jamun, Made Fresh Daily in Khaja Colony
+                Gulab Jamun, Made Fresh Daily in Kalaburagi
               </h1>
             </div>
 
@@ -52,7 +57,7 @@ export default function HeroSection() {
             </div>
 
             <p className="text-sm sm:text-base font-medium text-gold-soft">
-              Khaja Colony, Kalaburagi | Open Today: 10 AM - 10 PM
+              Hagarga Cross, Kalaburagi | Open Today: 10 AM - 10 PM
             </p>
 
             {/* Quick contact row */}
@@ -66,13 +71,13 @@ export default function HeroSection() {
               </a>
 
               <a
-                href={BUSINESS_CONFIG.googleMapsUrl}
+                href={locationWaUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 min-h-[42px] px-4 py-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-ivory font-medium transition-colors shrink-0"
               >
                 <MapPin className="w-4 h-4 shrink-0 text-[#fbbf24]" aria-hidden="true" />
-                <span>Get directions</span>
+                <span>Ask Exact Location</span>
               </a>
 
               <span className="inline-flex items-center gap-2 min-h-[40px] text-ivory/85">

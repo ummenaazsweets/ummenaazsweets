@@ -25,7 +25,7 @@ export default function SiteFooter() {
                 Umme Naaz Sweets is a brand of {BUSINESS_CONFIG.manufacturer} • {BUSINESS_CONFIG.manufacturerAddress}
               </p>
               <p className="text-sm text-gold-soft font-medium mt-1">
-                Khaja Colony, Kalaburagi | {BUSINESS_CONFIG.openingHours} | Call:{' '}
+                Hagarga Cross, Kalaburagi | {BUSINESS_CONFIG.openingHours} | Call:{' '}
                 <a href={BUSINESS_CONFIG.phoneHref} className="underline hover:text-white">
                   {BUSINESS_CONFIG.phoneDisplay}
                 </a>
