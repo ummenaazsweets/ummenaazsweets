@@ -11,9 +11,9 @@ export default function HeroSection() {
   return (
     <section id="top" className="bg-ivory pt-3 pb-6 sm:pt-6 sm:pb-10">
       <div className="max-w-6xl mx-auto px-3 sm:px-6">
-        <div className="rounded-[2rem] sm:rounded-[2.75rem] bg-gradient-to-br from-[#752020] via-brand to-[#551515] text-ivory border border-brand-dark ring-1 ring-inset ring-gold/25 shadow-lift px-5 py-7 sm:px-10 sm:py-12 lg:px-12 lg:py-14 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10 items-center">
+        <div className="rounded-[2rem] sm:rounded-[2.75rem] bg-gradient-to-br from-[#752020] via-brand to-[#551515] text-ivory border border-brand-dark ring-1 ring-inset ring-gold/25 shadow-lift px-5 py-7 sm:px-10 sm:py-12 lg:px-12 lg:py-14">
           {/* ───────── Text ───────── */}
-          <div className="lg:col-span-7 space-y-4 sm:space-y-5">
+          <div className="max-w-3xl space-y-4 sm:space-y-5">
             <div className="inline-flex w-fit max-w-full items-center gap-2 px-3 py-1 rounded-full bg-gold-soft text-[#92400e] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.08em] sm:tracking-[0.12em]">
               <span className="w-2 h-2 rounded-full bg-gold shrink-0" aria-hidden="true" />
               <span>Bestseller • Freshly prepared daily in Kalaburagi</span>
@@ -70,32 +70,6 @@ export default function HeroSection() {
                 <span>{BUSINESS_CONFIG.openingHours}</span>
               </span>
             </div>
-          </div>
-
-          {/* ───────── Seamless Blended Bowl Photo ───────── */}
-          <div className="lg:col-span-5 flex items-center justify-center">
-            <picture className="w-full max-w-[290px] sm:max-w-[360px] lg:max-w-[420px]">
-              {BUSINESS_CONFIG.heroWebpImage && (
-                <source
-                  srcSet={
-                    BUSINESS_CONFIG.heroWebpSmallImage
-                      ? `${BUSINESS_CONFIG.heroWebpSmallImage} 380w, ${BUSINESS_CONFIG.heroWebpImage} 600w`
-                      : BUSINESS_CONFIG.heroWebpImage
-                  }
-                  sizes="(max-width: 640px) 290px, 420px"
-                  type="image/webp"
-                />
-              )}
-              <img
-                src={BUSINESS_CONFIG.heroImage}
-                alt="Gulab Jamun from Umme Naaz Sweets"
-                width="600"
-                height="600"
-                decoding="async"
-                fetchPriority="high"
-                className="w-full h-auto object-contain select-none"
-              />
-            </picture>
           </div>
         </div>
       </div>

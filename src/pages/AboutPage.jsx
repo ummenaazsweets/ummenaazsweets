@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../config/business';
 import { buildGeneralEnquiryMessage, buildWhatsAppUrl } from '../utils/whatsappBuilder';
+import LogoMark from '../components/LogoMark';
 import WhatsAppIcon from '../components/WhatsAppIcon';
 
 export default function AboutPage() {
@@ -37,7 +38,8 @@ export default function AboutPage() {
     <div className="bg-ivory">
       <section className="pt-4 sm:pt-6">
         <div className="max-w-6xl mx-auto px-3 sm:px-6">
-          <div className="rounded-[2rem] sm:rounded-[2.5rem] bg-gradient-to-br from-[#752020] via-brand to-[#551515] text-ivory border border-brand-dark ring-1 ring-inset ring-gold/25 px-6 py-8 sm:px-10 sm:py-12">
+          <div className="rounded-[2rem] sm:rounded-[2.5rem] bg-gradient-to-br from-[#752020] via-brand to-[#551515] text-ivory border border-brand-dark ring-1 ring-inset ring-gold/25 px-6 py-8 sm:px-10 sm:py-12 flex flex-col md:flex-row items-start md:items-center gap-6">
+            <LogoMark className="h-14 sm:h-16 w-auto shrink-0" framed />
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-soft">
                 Umme Naaz Sweets is a brand of {BUSINESS_CONFIG.manufacturer}
